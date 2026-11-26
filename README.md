@@ -1,10 +1,10 @@
 # Rename the Planet
 
-[![make.fun competition](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)](https://make.fun/competitions/u-motasimfuad-rename-the-planet-094b0369)
-[![make.fun rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/ariies-cz/rename-the-planet/rank.svg)](https://make.fun/competitions/u-motasimfuad-rename-the-planet-094b0369)
-[![make.fun reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/ariies-cz/rename-the-planet/reward.svg)](https://make.fun/competitions/u-motasimfuad-rename-the-planet-094b0369)
+[![make.fun · u-motasimfuad-rename-the-planet-094b0369](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/inescz-cyber/rename-the-planet/rank.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/inescz-cyber/rename-the-planet/reward.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
 
-An entry for the make.fun **Rename the Planet** bounty, owned by **ariies-cz**
+An entry for the make.fun **Rename the Planet** bounty, owned by **inescz-cyber**
 in the **rename-the-planet** repository.
 
 ## Entry
